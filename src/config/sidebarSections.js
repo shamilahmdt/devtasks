@@ -210,6 +210,12 @@ const SIDEBAR_SECTIONS = [
         path: "/devutilities/regex",
       },
       {
+        label: "Glob Pattern Tester",
+        description:
+          "Test file paths against glob patterns with compiled regex preview and presets",
+        path: "/devutilities/glob-tester",
+      },
+      {
         label: "NanoID & ULID Generator",
         description: "Generate NanoID and ULID identifiers",
         path: "/devutilities/nanoid",
