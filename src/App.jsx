@@ -140,6 +140,7 @@ import DateCalculator from "./pages/DevUtilities/devutilities/DateCalculator";
 
 import KeyboardInspector from "./pages/DevUtilities/devutilities/KeyboardInspector";
 import ErrorMessageExplainer from "./pages/DevUtilities/devutilities/ErrorMessageExplainer";
+import AspectRatioCalculator from "./pages/DevUtilities/devutilities/AspectRatioCalculator";
 
 function App() {
   const [hudVisible, setHudVisible] = useState(false);
@@ -432,6 +433,10 @@ function AppInner({ toggleHUD, hudVisible }) {
               {/* Dev Utilities */}
 
               <Route path="/devutilities" element={<DevUtilities />} />
+              <Route
+                path="/devutilities/aspect-ratio-calculator"
+                element={<AspectRatioCalculator />}
+              />
               <Route
   path="/devutilities/error-explainer"
   element={<ErrorMessageExplainer />}
