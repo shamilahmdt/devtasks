@@ -385,6 +385,11 @@ const SIDEBAR_SECTIONS = [
         path: "/devutilities/css-filter",
       },
       {
+        label: "Aspect Ratio Calculator",
+        description: "Calculate ratios and resize dimensions proportionally",
+        path: "/devutilities/aspect-ratio-calculator",
+      },
+      {
         label: "CSS Unit Converter",
         description:
           "Convert CSS units and generate fluid typography clamp function",

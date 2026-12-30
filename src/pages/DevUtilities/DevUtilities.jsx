@@ -282,6 +282,29 @@ const DevUtilities = () => {
       ),
     },
     {
+      title: "Aspect Ratio Calculator",
+      description:
+        "Calculate aspect ratios, resize dimensions proportionally, and copy CSS or Tailwind output.",
+      keywords: "aspect ratio resize dimensions image video css tailwind proportion",
+      category: "CSS & Styling",
+      path: "/devutilities/aspect-ratio-calculator",
+      icon: (
+        <svg
+          className="w-6 h-6"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth={2}
+            d="M4 5h16v14H4zM4 9h16M9 5v14"
+          />
+        </svg>
+      ),
+    },
+    {
       title: "CSS Unit & Fluid Typography",
       description:
         "Convert CSS units instantly and generate fluid typography clamp() functions.",
