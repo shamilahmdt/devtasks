@@ -103,6 +103,7 @@ import ImageOptimizer from "./pages/DevUtilities/devutilities/ImageOptimizer";
 import ColorPaletteExtractor from "./pages/DevUtilities/devutilities/ColorPaletteExtractor";
 import MorseCodeConverter from "./pages/DevUtilities/devutilities/MorseCodeConverter";
 import YamlTomlConverter from "./pages/DevUtilities/devutilities/YamlTomlConverter";
+import JsonToSqlInsertGenerator from "./pages/DevUtilities/devutilities/JsonToSqlInsertGenerator";
 
 import HttpRequestConvertor from "./pages/DevUtilities/devutilities/HttpRequestConvertor";
 
@@ -386,6 +387,7 @@ function AppInner({ toggleHUD, hudVisible }) {
                 path="/devutilities/yaml-toml"
                 element={<YamlTomlConverter />}
               />
+              <Route path="/devutilities/json-to-sql-insert" element={<JsonToSqlInsertGenerator />} />
               <Route path="/devutilities/ascii-banner" element={<AsciiBannerGenerator />}
                />
               <Route

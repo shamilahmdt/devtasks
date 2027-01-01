@@ -253,6 +253,11 @@ const SIDEBAR_SECTIONS = [
         path: "/devutilities/yaml-toml",
       },
       {
+        label: "JSON to SQL INSERT",
+        description: "Generate SQL INSERT statements from JSON arrays offline.",
+        path: "/devutilities/json-to-sql-insert",
+      },
+      {
         label: "JSON to Types & Zod Converter",
         description:
           "Convert JSON structures into TypeScript interfaces, Go structs, or Zod schemas offline.",

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useTheme } from "../../context/ThemeContext";
 import SIDEBAR_SECTIONS from "../../config/sidebarSections";
-import { Tag, Calendar } from "lucide-react";
+import { Tag, Calendar, Database } from "lucide-react";
 
 const DevUtilities = () => {
   const { dark } = useTheme();
@@ -258,6 +258,14 @@ const DevUtilities = () => {
           />
         </svg>
       ),
+    },
+    {
+      title: "JSON to SQL INSERT Generator",
+      description: "Turn arrays of JSON objects into ready-to-run SQL INSERT statements, with dialect-aware escaping.",
+      category: "JSON & Data",
+      path: "/devutilities/json-to-sql-insert",
+      keywords: "json sql insert query database rows converter",
+      icon: <Database className="w-5 h-5" />,
     },
     {
       title: "YAML ↔ TOML Converter",
