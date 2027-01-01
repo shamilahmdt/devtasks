@@ -260,6 +260,14 @@ const DevUtilities = () => {
       ),
     },
     {
+      title: "JSON to SQL INSERT Generator",
+      description: "Turn arrays of JSON objects into ready-to-run SQL INSERT statements, with dialect-aware escaping.",
+      category: "JSON & Data",
+      path: "/devutilities/json-to-sql-insert",
+      keywords: "json sql insert query database rows converter",
+      icon: <Database className="w-5 h-5" />,
+    },
+    {
       title: "YAML ↔ TOML Converter",
       description:
         "Convert configuration structures between YAML and TOML syntax patterns completely offline.",
