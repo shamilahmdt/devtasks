@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useTheme } from "../../context/ThemeContext";
 import SIDEBAR_SECTIONS from "../../config/sidebarSections";
-import { Tag, Calendar } from "lucide-react";
+import { Tag, Calendar, Database } from "lucide-react";
 
 const DevUtilities = () => {
   const { dark } = useTheme();
